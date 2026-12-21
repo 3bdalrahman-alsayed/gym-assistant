@@ -1,0 +1,5 @@
+[
+  {"name": "Ahmed Samir", "specialty": "Strength", "slots": {"Sunday": ["17:00", "18:00"], "Tuesday": ["17:00", "19:00"], "Thursday": ["18:00"]}},
+  {"name": "Sara Nabil", "specialty": "Yoga", "slots": {"Monday": ["10:00", "18:00"], "Wednesday": ["10:00", "18:00"]}},
+  {"name": "Karim Adel", "specialty": "Cardio and weight training", "slots": {"Sunday": ["20:00"], "Thursday": ["16:00", "20:00"], "Saturday": ["12:00"]}}
+]
